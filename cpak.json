@@ -4,7 +4,7 @@
   "name": "Video Trimmer",
   "description": "Cut videos without re-encoding and export the selected fragment.",
   "version": "26.03.1",
-  "image": "ghcr.io/containerpak/video-trimmer@sha256:479c43d0a6c32f97f007b138f06f7aa3d0e6c52d1879dc7b013d203a41a71912",
+  "image": "ghcr.io/containerpak/video-trimmer@sha256:36b5d8c0523b583d34a02f84361047959941388d96fa4f255d86c03fc9e2a3a7",
   "binaries": [
     "/usr/bin/video-trimmer"
   ],
